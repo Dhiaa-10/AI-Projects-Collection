@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chat Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="chat-container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h1>AI Chat Assistant</h1>
+            <p>Experience the future of conversation</p>
+        </header>
+        <main class="chat-box" id="chat-box">
+            <!-- رسائل الدردشة ستظهر هنا -->
+            <div class="message assistant">
+                <div class="avatar">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="text">مرحباً! أنا مساعدك الذكي. كيف يمكنني مساعدتك اليوم؟</div>
+            </div>
+        </main>
+        <footer>
+            <form id="message-form" class="message-form">
+                <input type="text" id="message-input" placeholder="اكتب رسالتك هنا..." autocomplete="off">
+                <button type="submit">
+                    <i class="fas fa-paper-plane"></i>
+                    <span>إرسال</span>
+                </button>
+            </form>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
